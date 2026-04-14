@@ -1,0 +1,76 @@
+/* Reset default margins and set font */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: #0a0a0a; /* Deep black background */
+    color: white;
+}
+
+/* Center the card on the screen */
+.overlay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* The Glass/Dark Card */
+.card {
+    background-color: #121212; /* Slightly lighter than background */
+    border: 1px solid #222;    /* Subtle border */
+    padding: 40px;
+    border-radius: 24px;       /* Smooth rounded corners */
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #ffaa00; /* Yellow/Orange warning color */
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #b0b0b0; /* Dimmed text for better hierarchy */
+    margin-bottom: 30px;
+}
+
+/* The Blue Button */
+.btn {
+    display: inline-block;
+    background-color: #4bb8f0; /* Discord-ish blue/cyan */
+    color: black;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 50px;       /* Capsule shape */
+    font-weight: 600;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #4bb8f0; /* Discord-ish blue/cyan */
+    color: black;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 50px;       /* Capsule shape */
+    font-weight: 600;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #3aa6df;
+    transform: scale(1.05);    /* Slight pop on hover */
+}
